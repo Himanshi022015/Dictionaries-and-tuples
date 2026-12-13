@@ -1,0 +1,10 @@
+empty_tuple = ()
+my_tuple = (1,2,3,4,5)
+my_tuple2 = (1, 'name', 4.5, True)
+print(my_tuple2[2])
+my_tuple3 = ('name', (2,3,4,5), [1,2,3])
+print(my_tuple3)
+print(my_tuple3[1][2])
+for n in my_tuple3:
+    print(n)
+print(my_tuple[1:4])
